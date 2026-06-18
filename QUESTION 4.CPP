@@ -1,0 +1,20 @@
+ //NAME:AUSTIN SAM
+//ID:01244645B
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+    string word;
+
+    cout << "Enter a string: ";
+    cin >> word;
+
+    if(word == "hello")
+        cout << "Hello!";
+    else
+        cout << "Goodbye!";
+
+    return 0;
+}
